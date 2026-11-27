@@ -1,0 +1,81 @@
+/* Centers everything in the middle of the screen */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d69853; 
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Styles the <main> tag as the white card container */
+main {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center; 
+}
+
+/* Styles the Add Member link */
+.add-member-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #1a0dab;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.add-member-btn:hover {
+    text-decoration: underline;
+}
+
+/* Table Layout */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    padding: 10px 20px;
+    border-bottom: 2px solid #555;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+td {
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+    vertical-align: middle;
+}
+
+/* Shared Button Styles */
+button {
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+/* Styles the Add points button */
+.add-point-btn {
+    background-color: #28a745;
+}
+
+.add-point-btn:hover {
+    background-color: #218838;
+}
+
+/* Styles the Delete points button */
+.delete-point-btn {
+    background-color: #dc3545;
+}
+
+.delete-point-btn:hover {
+    background-color: #c82333;
+}

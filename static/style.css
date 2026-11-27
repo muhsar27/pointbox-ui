@@ -1,37 +1,43 @@
+/* Centers everything in the middle of the screen */
 body{
+    margin: 0;
+    min-height: 100vh;
     display: flex;
-    margin: 0 auto;
-    flex-direction: column;
-    /* justify-content: center; */
+    justify-content: center;
     align-items: center;
-
+    background-color: #d69853; 
+    font-family: Arial, sans-serif;
+    color: #333;
 }
-.add-member-btn{
-    border:none;
+
+/* Styles the <main> tag as the white card container */
+main {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center; 
+}
+
+/* Styles the Add Member link */
+.add-member-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #1a0dab;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border: ;
     padding: 6px 12px;
     border-radius: 10px;
     cursor: pointer;
-    /* font-weight: bold; */
-    background-color: blue;
-    color: white;
-    text-decoration: none;
-}
-
-table{
-    border: solid 1px;
     
-
 }
 
-th{
-    
-    border: solid 1px;
-    background-color: grey;
-}
+/* .add-member-btn:hover {
+    text-decoration: underline;
+} */
 
-.add-point-btn{
-    background-color: green;
-}
-.delete-point-btn{
-     background-color: red;
-}
+
+
+
